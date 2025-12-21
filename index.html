@@ -387,49 +387,56 @@
             <h2 class="font-serif text-3xl md:text-5xl text-alma-cream">Practical Info</h2>
         </div>
 
-        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12 items-start">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 items-stretch">
             
-            <!-- COLONNE 1 : DETAILS -->
-            <div class="space-y-6">
-                <h3 class="font-serif text-lg text-alma-gold h-8 flex items-center">Details</h3>
-                <div class="space-y-4 text-sm font-light text-alma-sand/60 font-mono border-t border-white/5 pt-6">
-                    <div class="flex items-center gap-4"><i data-lucide="clock" class="w-4 h-4 text-alma-rust"></i> 60–75 minutes</div>
-                    <div class="flex items-center gap-4"><i data-lucide="moon" class="w-4 h-4 text-alma-rust"></i> Lights low / Dark</div>
-                    <div class="flex items-center gap-4"><i data-lucide="footprints" class="w-4 h-4 text-alma-rust"></i> Barefoot</div>
-                    <div class="flex items-center gap-4"><i data-lucide="mic-off" class="w-4 h-4 text-alma-rust"></i> No talking</div>
+            <!-- COLONNE 1 : DETAILS (CARD STYLE) -->
+            <div class="p-8 border border-white/5 bg-white/[0.02] hover:bg-white/[0.04] transition-colors duration-500 flex flex-col">
+                <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-white/5 pb-4">Details</h3>
+                <div class="space-y-4 text-sm font-light text-alma-sand/60 font-mono">
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="clock" class="w-4 h-4 text-alma-rust"></i> Duration</span> <span class="text-white">60–75 min</span></div>
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="moon" class="w-4 h-4 text-alma-rust"></i> Light</span> <span class="text-white">Low / Dark</span></div>
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="footprints" class="w-4 h-4 text-alma-rust"></i> Feet</span> <span class="text-white">Barefoot</span></div>
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="mic-off" class="w-4 h-4 text-alma-rust"></i> Code</span> <span class="text-white">No talking</span></div>
                 </div>
             </div>
 
-            <!-- COLONNE 2 : PRICING -->
-            <div class="space-y-6">
-                <h3 class="font-serif text-lg text-alma-gold h-8 flex items-center">Energy Exchange</h3>
+            <!-- COLONNE 2 : PRICING (CARD STYLE) -->
+            <div class="p-8 border border-white/5 bg-white/[0.02] hover:bg-white/[0.04] transition-colors duration-500 flex flex-col text-center relative group">
+                <!-- Petit highlight visuel pour le prix -->
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-alma-rust to-transparent opacity-50"></div>
                 
-                <div class="p-8 bg-alma-rust/5 border border-alma-rust/20 text-center">
+                <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-white/5 pb-4">Energy Exchange</h3>
+                
+                <div class="flex-grow flex flex-col justify-center">
                     <div class="flex items-baseline justify-center gap-2 mb-2">
                         <span class="text-4xl font-serif text-alma-sand">20€</span>
                         <span class="text-xs uppercase text-alma-sand/40">Drop In</span>
                     </div>
                     <p class="text-sm font-light text-alma-sand/60 mb-8">Drop in. No commitment.</p>
-                    <!-- CTA PRICING MODIFIÉ -->
-                    <a href="https://almacircle.fillout.com/register" target="_blank" class="block w-full py-4 bg-alma-rust text-white text-center font-serif text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-black transition-colors shadow-lg">
+                    
+                    <a href="https://almacircle.fillout.com/register" target="_blank" class="block w-full py-4 bg-alma-rust text-white text-center font-serif text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-alma-obsidian transition-colors shadow-lg">
                         Book your session
                     </a>
                     <p class="mt-4 text-[10px] text-alma-sand/30 uppercase tracking-widest text-center">Class packs available</p>
                 </div>
             </div>
 
-            <!-- COLONNE 3 : LOCATION -->
-            <div class="space-y-6">
-                <h3 class="font-serif text-lg text-alma-gold h-8 flex items-center">Location</h3>
-                <div class="space-y-4 pt-0">
-                    <div class="h-48 w-full overflow-hidden rounded-sm border border-white/5 relative group">
+            <!-- COLONNE 3 : LOCATION (CARD STYLE) -->
+            <div class="p-8 border border-white/5 bg-white/[0.02] hover:bg-white/[0.04] transition-colors duration-500 flex flex-col">
+                <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-white/5 pb-4">Location</h3>
+                <div class="space-y-4">
+                    <div class="h-40 w-full overflow-hidden rounded-sm border border-white/5 relative group">
                         <img src="portugal.jpg" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700" alt="Lisbon" onerror="this.src='https://images.unsplash.com/photo-1559737594-b9574d5b1b93?q=80&w=2600&auto=format&fit=crop'">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
-                            <!-- TEXTE LOCALISATION MODIFIÉ -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex items-end p-4">
                             <p class="text-white font-serif text-sm">Lisbon</p>
                         </div>
                     </div>
-                    <!-- TEXTE MYSTÈRE SUPPRIMÉ -->
+                    <div class="flex items-start gap-3 mt-4">
+                         <i data-lucide="map-pin" class="w-4 h-4 text-alma-rust mt-1 flex-shrink-0"></i>
+                         <p class="text-xs text-alma-sand/60 leading-relaxed font-light">
+                            Exact location shared after booking.<br>A space for mystery and safety.
+                         </p>
+                    </div>
                 </div>
             </div>
 
@@ -521,10 +528,10 @@
         <div class="max-w-md mx-auto px-6">
             <h2 class="font-serif text-xl text-alma-sand mb-8">Alma is a space to release,<br><span class="italic text-alma-gold">not to perform.</span></h2>
             
-            <!-- CTA FOOTER MODIFIÉ -->
+            <!-- CTA FOOTER MODIFIÉ (Style HERO) -->
             <div class="mb-12">
-                 <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-10 py-3 border border-alma-rust/50 text-alma-rust hover:bg-alma-rust hover:text-white transition-all font-serif text-xs uppercase tracking-widest">
-                    Book your session
+                 <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-12 py-4 bg-alma-rust text-white font-serif text-xs uppercase tracking-[0.25em] hover:bg-white hover:text-alma-obsidian transition-all duration-500 shadow-[0_0_40px_rgba(88,41,30,0.5)]">
+                    Join the release session
                 </a>
             </div>
 
