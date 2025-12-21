@@ -140,25 +140,25 @@
         <a href="#concept" class="mobile-link font-serif text-3xl text-alma-cream hover:text-alma-gold transition-colors">The Concept</a>
         <a href="#why" class="mobile-link font-serif text-3xl text-alma-cream hover:text-alma-gold transition-colors">Why It Works</a>
         <a href="#practical" class="mobile-link font-serif text-3xl text-alma-cream hover:text-alma-gold transition-colors">Info</a>
-        <a href="https://almacircle.fillout.com/register" target="_blank" class="mobile-link font-serif text-3xl text-alma-gold italic">Join the release session</a>
+        <!-- CTA MOBILE MODIFIÉ -->
+        <a href="https://almacircle.fillout.com/register" target="_blank" class="mobile-link font-serif text-3xl text-alma-gold italic">Book your session</a>
     </div>
+
     <!-- 1. HERO - MOVE. RELEASE. -->
     <section class="relative min-h-screen w-full overflow-hidden flex items-center justify-center grain-overlay pb-10">
         <div class="absolute inset-0 z-0">
-            <!-- NOUVELLE PROPOSITION VISUELLE (En attendant votre création) -->
-            <!-- Image : Mouvement flou, chaud, artistique -->
             <img src="release.jpg" 
                  class="w-full h-full object-cover opacity-60 animate-ken-burns contrast-125 saturate-110 mix-blend-screen" 
                  alt="Somatic Dance"
-                 onerror="this.src='https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?q=80&w=2600&auto=format&fit=crop'">
-            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-alma-obsidian/30 to-alma-obsidian"></div>
+                 onerror="this.src='https://images.unsplash.com/photo-1540324155974-7af1487b34de?q=80&w=2600&auto=format&fit=crop'">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-alma-obsidian/20 to-alma-obsidian"></div>
         </div>
 
         <div class="relative z-10 text-center px-6 max-w-4xl animate-fade-in-up mt-20">
             <p class="mb-8 text-[10px] md:text-xs tracking-[0.4em] uppercase font-bold text-alma-gold/90">
                 Lisbon
             </p>
-            <h1 class="font-serif text-5xl md:text-7xl lg:text-9xl leading-none mb-10 text-alma-cream tracking-tight drop-shadow-2xl">
+            <h1 class="font-serif text-3xl md:text-5xl lg:text-7xl leading-none mb-10 text-alma-cream tracking-tight drop-shadow-2xl">
                 Move. Release.<br>
                 <span class="text-alma-gold/90 italic font-light">Come Back to Yourself.</span>
             </h1>
@@ -177,8 +177,9 @@
                 <span class="text-alma-gold">Just presence</span>
             </div>
             
+            <!-- CTA HERO MODIFIÉ -->
             <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-12 py-4 bg-alma-rust text-white font-serif text-xs uppercase tracking-[0.25em] hover:bg-white hover:text-alma-obsidian transition-all duration-500 shadow-[0_0_50px_rgba(88,41,30,0.6)]">
-                Join the release session
+                Book your session
             </a>
         </div>
         
@@ -378,21 +379,20 @@
     </section>
 
     <!-- 7. PRACTICAL & PRICING -->
-    <!-- ESPACE RÉDUIT : pt-16 (au lieu de py-32) -->
     <section id="practical" class="pt-16 pb-32 bg-[#0C0807] px-6 border-t border-white/5">
         <div class="separator-gradient"></div>
         
-        <!-- AJOUT DU TITRE DE SECTION -->
         <div class="text-center mb-16">
             <span class="text-alma-gold text-[10px] tracking-[0.3em] uppercase block mb-4 font-sans">Everything you need</span>
             <h2 class="font-serif text-3xl md:text-5xl text-alma-cream">Practical Info</h2>
         </div>
 
-        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12">
-            <!-- Practical Info -->
-            <div class="md:col-span-1 space-y-6">
-                <h3 class="font-serif text-lg text-alma-gold mb-6">Details</h3>
-                <div class="space-y-4 text-sm font-light text-alma-sand/60 font-mono">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12 items-start">
+            
+            <!-- COLONNE 1 : DETAILS -->
+            <div class="space-y-6">
+                <h3 class="font-serif text-lg text-alma-gold h-8 flex items-center">Details</h3>
+                <div class="space-y-4 text-sm font-light text-alma-sand/60 font-mono border-t border-white/5 pt-6">
                     <div class="flex items-center gap-4"><i data-lucide="clock" class="w-4 h-4 text-alma-rust"></i> 60–75 minutes</div>
                     <div class="flex items-center gap-4"><i data-lucide="moon" class="w-4 h-4 text-alma-rust"></i> Lights low / Dark</div>
                     <div class="flex items-center gap-4"><i data-lucide="footprints" class="w-4 h-4 text-alma-rust"></i> Barefoot</div>
@@ -400,29 +400,39 @@
                 </div>
             </div>
 
-            <!-- Pricing (Warm Card) -->
-            <div class="md:col-span-1 space-y-6 p-8 bg-alma-rust/5 border border-alma-rust/20">
-                <h3 class="font-serif text-lg text-alma-gold mb-6">Energy Exchange</h3>
-                <div class="flex items-baseline gap-4 mb-2">
-                    <span class="text-4xl font-serif text-alma-sand">20€</span>
-                    <span class="text-xs uppercase text-alma-sand/40">Drop In</span>
+            <!-- COLONNE 2 : PRICING -->
+            <div class="space-y-6">
+                <h3 class="font-serif text-lg text-alma-gold h-8 flex items-center">Energy Exchange</h3>
+                
+                <div class="p-8 bg-alma-rust/5 border border-alma-rust/20 text-center">
+                    <div class="flex items-baseline justify-center gap-2 mb-2">
+                        <span class="text-4xl font-serif text-alma-sand">20€</span>
+                        <span class="text-xs uppercase text-alma-sand/40">Drop In</span>
+                    </div>
+                    <p class="text-sm font-light text-alma-sand/60 mb-8">Drop in. No commitment.</p>
+                    <!-- CTA PRICING MODIFIÉ -->
+                    <a href="https://almacircle.fillout.com/register" target="_blank" class="block w-full py-4 bg-alma-rust text-white text-center font-serif text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-black transition-colors shadow-lg">
+                        Book your session
+                    </a>
+                    <p class="mt-4 text-[10px] text-alma-sand/30 uppercase tracking-widest text-center">Class packs available</p>
                 </div>
-                <p class="text-sm font-light text-alma-sand/60 mb-8">Drop in. No commitment.</p>
-                <a href="https://almacircle.fillout.com/register" target="_blank" class="block w-full py-4 bg-alma-rust text-white text-center font-serif text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-black transition-colors shadow-lg">
-                    Join the release session
-                </a>
-                <p class="mt-4 text-[10px] text-alma-sand/30 uppercase tracking-widest text-center">Class packs available</p>
             </div>
 
-            <!-- Location -->
-            <div class="md:col-span-1 space-y-6">
-                <h3 class="font-serif text-lg text-alma-gold mb-6">Location</h3>
-                <div class="h-32 w-full overflow-hidden mb-4 rounded-sm border border-white/5">
-                    <img src="portugal.jpg" class="w-full h-full object-cover opacity-60" alt="Lisbon" onerror="this.src='https://images.unsplash.com/photo-1559737594-b9574d5b1b93?q=80&w=2600&auto=format&fit=crop'">
+            <!-- COLONNE 3 : LOCATION -->
+            <div class="space-y-6">
+                <h3 class="font-serif text-lg text-alma-gold h-8 flex items-center">Location</h3>
+                <div class="space-y-4 pt-0">
+                    <div class="h-48 w-full overflow-hidden rounded-sm border border-white/5 relative group">
+                        <img src="portugal.jpg" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700" alt="Lisbon" onerror="this.src='https://images.unsplash.com/photo-1559737594-b9574d5b1b93?q=80&w=2600&auto=format&fit=crop'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+                            <!-- TEXTE LOCALISATION MODIFIÉ -->
+                            <p class="text-white font-serif text-sm">Lisbon</p>
+                        </div>
+                    </div>
+                    <!-- TEXTE MYSTÈRE SUPPRIMÉ -->
                 </div>
-                <p class="text-lg font-light text-alma-cream">Lisbon / Costa da Caparica</p>
-                <p class="text-xs text-alma-sand/50 mt-2 uppercase tracking-widest">Exact location shared after booking.<br>A space for mystery and safety.</p>
             </div>
+
         </div>
     </section>
 
@@ -511,10 +521,10 @@
         <div class="max-w-md mx-auto px-6">
             <h2 class="font-serif text-xl text-alma-sand mb-8">Alma is a space to release,<br><span class="italic text-alma-gold">not to perform.</span></h2>
             
-            <!-- CTA FOOTER : Style aligné sur le Hero -->
+            <!-- CTA FOOTER MODIFIÉ -->
             <div class="mb-12">
-                 <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-12 py-4 bg-alma-rust text-white font-serif text-xs uppercase tracking-[0.25em] hover:bg-white hover:text-alma-obsidian transition-all duration-500 shadow-[0_0_40px_rgba(88,41,30,0.5)]">
-                    Join the release session
+                 <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-10 py-3 border border-alma-rust/50 text-alma-rust hover:bg-alma-rust hover:text-white transition-all font-serif text-xs uppercase tracking-widest">
+                    Book your session
                 </a>
             </div>
 
