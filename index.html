@@ -1,15 +1,13 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="fr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ALMA DANCE | Move. Feel. Release.</title>
     
-    <!-- FAVICON -->
+    <!-- FAVICON & PARTAGE -->
     <link rel="icon" href="logo.jpg" type="image/jpeg">
     <link rel="shortcut icon" href="logo.jpg" type="image/jpeg">
-    
-    <!-- METADATA -->
     <meta property="og:title" content="ALMA DANCE | Move. Feel. Release.">
     <meta property="og:description" content="A weekly dance ritual to reconnect with your body, your rhythm, and your inner world. Lisbon / Costa da Caparica.">
     <meta property="og:image" content="https://almacircle.vercel.app/logo.jpg">
@@ -25,13 +23,14 @@
                 extend: {
                     colors: {
                         alma: {
-                            obsidian: '#0C0807', // Noir chaud (Terre d'ombre)
-                            deepBrown: '#140F0D', // Brun très sombre
-                            rust: '#58291E',     // Rouge terreux
-                            amber: '#8B4513',    // Lumière
-                            gold: '#C6A664',     // Doré patiné
-                            cream: '#F2E8D9',    // Texte principal
-                            sand: '#EBE0CC',     // Texte secondaire
+                            // NOUVELLE PALETTE "WARM DARK" (Plus douce, moins noire)
+                            obsidian: '#1C1917', // Gris chaud foncé (Stone-900) au lieu de noir
+                            dark: '#292524',     // Gris pierre (Stone-800) pour les cartes
+                            rust: '#8F3F28',     // Rouille plus vibrante pour le contraste
+                            amber: '#B45309',
+                            gold: '#D4AF37',     // Or plus lumineux
+                            cream: '#F5F5F4',    // Blanc cassé plus clair pour le texte principal
+                            sand: '#E7E5E4',     // Sable clair pour le texte secondaire
                         }
                     },
                     fontFamily: {
@@ -43,7 +42,6 @@
                         'fade-in-up': 'fadeInUp 1.2s ease-out forwards',
                         'ken-burns': 'kenburns 25s ease-in-out infinite alternate',
                         'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'marquee': 'marquee 30s linear infinite',
                     },
                     keyframes: {
                         fadeInUp: {
@@ -53,10 +51,6 @@
                         kenburns: {
                             '0%': { transform: 'scale(1)' },
                             '100%': { transform: 'scale(1.15)' },
-                        },
-                        marquee: {
-                            '0%': { transform: 'translateX(0%)' },
-                            '100%': { transform: 'translateX(-100%)' },
                         }
                     }
                 }
@@ -64,19 +58,19 @@
         }
     </script>
     <style>
-        /* FOND GLOBAL CHAUD */
-        body { background-color: #0C0807; color: #F2E8D9; font-family: 'Montserrat', sans-serif; }
+        /* Fond global éclairci (Stone-950 approx) pour moins de fatigue visuelle */
+        body { background-color: #12100E; color: #F5F5F4; font-family: 'Montserrat', sans-serif; }
         
         .grain-overlay::after {
             content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
             background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
-            opacity: 0.06; mix-blend-mode: overlay; pointer-events: none; z-index: 10;
+            opacity: 0.05; mix-blend-mode: overlay; pointer-events: none; z-index: 10;
         }
 
-        /* LIGNE DE SÉPARATION DORÉE */
+        /* Séparateurs plus lumineux */
         .separator-gradient {
             height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(198, 166, 100, 0.3), transparent);
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.3), transparent);
             width: 100%; margin: 0 auto; position: absolute; top: 0; left: 0; z-index: 20;
         }
 
@@ -95,18 +89,8 @@
         @keyframes sweep { 0% {opacity: 0; transform: translateY(-10px)} 100% {opacity: 1; transform: translateY(0)} }
         
         ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #0C0807; }
-        ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
-        
-        .eyebrow {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.65rem;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
-            color: #C6A664;
-            display: block;
-            margin-bottom: 1rem;
-        }
+        ::-webkit-scrollbar-track { background: #1C1917; }
+        ::-webkit-scrollbar-thumb { background: #44403C; border-radius: 3px; }
     </style>
 </head>
 <body class="antialiased overflow-x-hidden selection:bg-alma-rust selection:text-white font-sans">
@@ -116,13 +100,13 @@
         <a href="#" class="font-serif text-xl tracking-[0.2em] font-bold">ALMA</a>
         
         <div class="flex items-center gap-6">
-            <div class="hidden md:flex gap-8 text-[10px] uppercase tracking-widest text-alma-cream/80">
+            <div class="hidden md:flex gap-8 text-[10px] uppercase tracking-widest text-alma-cream/90 font-medium">
                 <a href="#concept" class="hover:text-alma-gold transition-colors">Concept</a>
                 <a href="#why" class="hover:text-alma-gold transition-colors">Experience</a>
                 <a href="#practical" class="hover:text-alma-gold transition-colors">Info</a>
             </div>
 
-            <a href="https://almacircle.fillout.com/register" target="_blank" class="px-6 py-2 border border-alma-cream/30 hover:bg-alma-cream hover:text-alma-obsidian transition-all duration-500 uppercase text-[10px] tracking-widest">
+            <a href="https://almacircle.fillout.com/register" target="_blank" class="px-6 py-2 border border-alma-cream/40 hover:bg-alma-cream hover:text-alma-obsidian transition-all duration-500 uppercase text-[10px] tracking-widest font-bold">
                 Book
             </a>
 
@@ -140,22 +124,21 @@
         <a href="#concept" class="mobile-link font-serif text-3xl text-alma-cream hover:text-alma-gold transition-colors">The Concept</a>
         <a href="#why" class="mobile-link font-serif text-3xl text-alma-cream hover:text-alma-gold transition-colors">Why It Works</a>
         <a href="#practical" class="mobile-link font-serif text-3xl text-alma-cream hover:text-alma-gold transition-colors">Info</a>
-        <!-- CTA MOBILE MODIFIÉ -->
-        <a href="https://almacircle.fillout.com/register" target="_blank" class="mobile-link font-serif text-3xl text-alma-gold italic">Book your session</a>
+        <a href="https://almacircle.fillout.com/register" target="_blank" class="mobile-link font-serif text-3xl text-alma-gold italic">Join the release session</a>
     </div>
 
-    <!-- 1. HERO - MOVE. RELEASE. -->
+    <!-- 1. HERO -->
     <section class="relative min-h-screen w-full overflow-hidden flex items-center justify-center grain-overlay pb-10">
         <div class="absolute inset-0 z-0">
             <img src="release.jpg" 
                  class="w-full h-full object-cover opacity-60 animate-ken-burns contrast-125 saturate-110 mix-blend-screen" 
                  alt="Somatic Dance"
                  onerror="this.src='https://images.unsplash.com/photo-1540324155974-7af1487b34de?q=80&w=2600&auto=format&fit=crop'">
-            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-alma-obsidian/20 to-alma-obsidian"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-alma-obsidian/10 to-[#12100E]"></div>
         </div>
 
         <div class="relative z-10 text-center px-6 max-w-4xl animate-fade-in-up mt-20">
-            <p class="mb-8 text-[10px] md:text-xs tracking-[0.4em] uppercase font-bold text-alma-gold/90">
+            <p class="mb-8 text-[10px] md:text-xs tracking-[0.4em] uppercase font-bold text-alma-gold">
                 Lisbon
             </p>
             <h1 class="font-serif text-3xl md:text-5xl lg:text-7xl leading-none mb-10 text-alma-cream tracking-tight drop-shadow-2xl">
@@ -165,11 +148,12 @@
             
             <div class="h-[1px] w-24 bg-gradient-to-r from-transparent via-alma-gold/50 to-transparent mx-auto mb-10"></div>
             
-            <p class="text-xs md:text-sm font-light tracking-[0.2em] leading-relaxed text-alma-sand/90 max-w-xl mx-auto uppercase mb-12">
+            <!-- Texte plus clair (cream/90) -->
+            <p class="text-xs md:text-sm font-medium tracking-[0.2em] leading-relaxed text-alma-cream/90 max-w-xl mx-auto uppercase mb-12 drop-shadow-md">
                 A weekly guided somatic dance ritual to reconnect with your body, your rhythm, and your inner world.
             </p>
             
-            <div class="flex flex-col md:flex-row justify-center items-center gap-4 text-xs uppercase tracking-widest text-alma-sand/60 font-light mb-12">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 text-xs uppercase tracking-widest text-alma-sand/80 font-medium mb-12">
                 <span>No choreography</span>
                 <span class="hidden md:inline text-alma-gold">•</span>
                 <span>No level required</span>
@@ -177,54 +161,51 @@
                 <span class="text-alma-gold">Just presence</span>
             </div>
             
-            <!-- CTA HERO MODIFIÉ -->
-            <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-12 py-4 bg-alma-rust text-white font-serif text-xs uppercase tracking-[0.25em] hover:bg-white hover:text-alma-obsidian transition-all duration-500 shadow-[0_0_50px_rgba(88,41,30,0.6)]">
+            <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-12 py-4 bg-alma-rust text-white font-serif text-xs uppercase tracking-[0.25em] hover:bg-white hover:text-alma-obsidian transition-all duration-500 shadow-[0_0_50px_rgba(143,63,40,0.6)]">
                 Join the release session
             </a>
         </div>
         
-        <!-- CORRECTION ALIGNEMENT : w-full + text-center pour un centrage parfait -->
-        <div class="absolute bottom-10 w-full text-center text-alma-cream/30 text-[10px] uppercase tracking-widest animate-pulse z-20">
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-alma-cream/40 text-[10px] uppercase tracking-widest animate-pulse z-20">
             Scroll to enter
         </div>
     </section>
 
-    <!-- 2. WHAT IS ALMA (Warm Background) -->
-    <!-- Gradient de fond : Obsidian vers un brun très sombre -->
-    <section id="concept" class="pt-20 pb-10 md:pt-32 md:pb-16 bg-gradient-to-b from-alma-obsidian via-[#140F0D] to-alma-obsidian relative grain-overlay">
+    <!-- 2. WHAT IS ALMA (Background: Obsidian > Dark Brown) -->
+    <section id="concept" class="pt-20 pb-10 md:pt-32 md:pb-16 bg-gradient-to-b from-[#12100E] via-alma-dark to-[#12100E] relative grain-overlay">
         <div class="separator-gradient"></div>
         <div class="max-w-6xl mx-auto px-6">
             <div class="grid md:grid-cols-2 gap-16 items-center">
                 <div class="order-2 md:order-1">
                     <span class="text-alma-gold text-[10px] tracking-[0.3em] uppercase block mb-8">WHAT ALMA IS</span>
-                    <h2 class="font-serif text-3xl md:text-5xl text-alma-sand leading-tight">
+                    <h2 class="font-serif text-3xl md:text-5xl text-alma-cream leading-tight">
                         Alma is a somatic<br>dance experience.
                     </h2>
-                    <div class="space-y-6 text-alma-sand/80 font-light text-lg leading-relaxed">
+                    <div class="space-y-6 text-alma-sand/90 font-light text-lg leading-relaxed">
                         <p>No choreography. No performance.<br>Just movement, rhythm and release.</p>
                         <p>You’re guided step by step — from grounding to expansion to energetic liberation.</p>
-                        <div class="p-6 bg-alma-rust/5 border-l border-alma-rust mt-6">
+                        <div class="p-6 bg-alma-rust/10 border-l-2 border-alma-rust mt-6">
                             <p class="text-alma-gold italic">Music gets louder. Lights get deeper. The body lets go.</p>
                         </div>
                     </div>
                 </div>
                 <div class="order-1 md:order-2 relative h-[600px] w-full overflow-hidden rounded-sm shadow-2xl">
                     <img src="movement.jpg" 
-                         class="w-full h-full object-cover opacity-70 grayscale contrast-125 hover:scale-105 transition-transform duration-1000" 
+                         class="w-full h-full object-cover opacity-80 grayscale contrast-110 hover:scale-105 transition-transform duration-1000" 
                          alt="Body Movement"
                          onerror="this.src='https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=2600&auto=format&fit=crop'">
-                    <div class="absolute inset-0 bg-gradient-to-t from-alma-obsidian via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#12100E] via-transparent to-transparent"></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 3. WHY IT WORKS (Sticky Scroll - Warm Dark) -->
+    <!-- 3. WHY IT WORKS (Background: Dark Brown) -->
     <section id="why" class="bg-alma-obsidian relative border-t border-white/5">
         <div class="separator-gradient"></div>
         <div class="pt-12 pb-20 md:pt-16 text-center px-6">
             <h2 class="font-serif text-3xl md:text-5xl text-alma-cream">WHY IT WORKS</h2>
-            <p class="text-alma-sand/40 text-[10px] uppercase tracking-widest mt-4">The Alchemy of Movement</p>
+            <p class="text-alma-sand/50 text-[10px] uppercase tracking-widest mt-4">The Alchemy of Movement</p>
         </div>
 
         <div class="relative max-w-7xl mx-auto px-6 pb-32">
@@ -234,7 +215,7 @@
                     <div class="experience-block group" data-index="0">
                         <span class="text-[10px] text-alma-gold uppercase tracking-widest mb-4 block font-sans">The Sound</span>
                         <h3 class="font-serif text-4xl md:text-5xl text-alma-cream mb-6 transition-colors duration-500 group-hover:text-alma-rust">Music that carries you</h3>
-                        <p class="text-alma-sand/70 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
+                        <p class="text-alma-sand/80 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
                             Deep, warm, rhythmic sounds. Arabo house, organic beats, slow builds. From grounding to release. The body understands before the mind does.
                         </p>
                     </div>
@@ -242,7 +223,7 @@
                     <div class="experience-block group" data-index="1">
                         <span class="text-[10px] text-alma-gold uppercase tracking-widest mb-4 block font-sans">The Facilitation</span>
                         <h3 class="font-serif text-4xl md:text-5xl text-alma-cream mb-6 transition-colors duration-500 group-hover:text-alma-rust">Simple Guidance</h3>
-                        <p class="text-alma-sand/70 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
+                        <p class="text-alma-sand/80 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
                             You’re not led by instructions, but by presence. A voice to anchor you. A space to let go safely. No dance level required.
                         </p>
                     </div>
@@ -250,7 +231,7 @@
                     <div class="experience-block group" data-index="2">
                         <span class="text-[10px] text-alma-gold uppercase tracking-widest mb-4 block font-sans">The Field</span>
                         <h3 class="font-serif text-4xl md:text-5xl text-alma-cream mb-6 transition-colors duration-500 group-hover:text-alma-rust">Collective Energy</h3>
-                        <p class="text-alma-sand/70 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
+                        <p class="text-alma-sand/80 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
                             A collective energy, without pressure. Moving together amplifies the release. You are alone in your experience, but held by the group.
                         </p>
                     </div>
@@ -258,7 +239,7 @@
                      <div class="experience-block group" data-index="3">
                         <span class="text-[10px] text-alma-gold uppercase tracking-widest mb-4 block font-sans">The Container</span>
                         <h3 class="font-serif text-4xl md:text-5xl text-alma-cream mb-6 transition-colors duration-500 group-hover:text-alma-rust">Space to Feel</h3>
-                        <p class="text-alma-sand/70 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
+                        <p class="text-alma-sand/80 font-light leading-relaxed mb-6 max-w-md font-sans text-lg">
                             A space to feel, not to think. Low lights, no mirrors, no judgment. Just you and the movement.
                         </p>
                     </div>
@@ -266,7 +247,7 @@
 
                 <!-- Right: Visuals (Sticky) -->
                 <div class="hidden md:block relative h-[60vh] sticky top-[20vh]">
-                    <div class="absolute inset-0 rounded-sm overflow-hidden border border-white/5 shadow-2xl shadow-alma-obsidian">
+                    <div class="absolute inset-0 rounded-sm overflow-hidden border border-white/10 shadow-2xl shadow-black/50">
                         <div class="absolute inset-0 bg-gradient-to-t from-alma-obsidian/80 via-transparent to-transparent z-10"></div>
                         <img src="sound.jpg" class="sticky-img opacity-100" id="img-0" alt="Music" onerror="this.src='https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=2600&auto=format&fit=crop'">
                         <img src="ines.jpg" class="sticky-img opacity-0" id="img-1" alt="Guidance" onerror="this.src='https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?q=80&w=2600&auto=format&fit=crop'">
@@ -278,19 +259,18 @@
         </div>
     </section>
 
-    <!-- 4. IMMERSION VIDEO/TEXT BLOCK -->
+    <!-- 4. IMMERSION VIDEO -->
     <section class="relative h-[80vh] w-full overflow-hidden flex items-end justify-center pb-32 bg-alma-obsidian">
         <div class="separator-gradient"></div>
         <div class="absolute inset-0 z-0">
-            <!-- IMAGE LOCALE : immersion.jpg -->
             <img src="immersion.jpg" 
-                 class="w-full h-full object-cover opacity-40 grayscale mix-blend-screen" 
+                 class="w-full h-full object-cover opacity-50 grayscale mix-blend-screen" 
                  alt="Immersion"
                  onerror="this.src='https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=2600&auto=format&fit=crop'">
             <div class="absolute inset-0 bg-gradient-to-t from-alma-obsidian via-alma-obsidian/40 to-transparent"></div>
         </div>
         <div class="relative z-10 text-center px-6">
-            <p class="font-serif text-2xl md:text-4xl text-alma-cream mb-6 leading-relaxed max-w-3xl mx-auto text-balance drop-shadow-lg">
+            <p class="font-serif text-2xl md:text-4xl text-alma-cream mb-6 leading-relaxed max-w-3xl mx-auto text-balance drop-shadow-xl">
                 This is not a typical dance class.<br>
                 It’s a reset. A spiritual experience.<br>
                 A somatic release.
@@ -301,15 +281,14 @@
     <!-- 5. MUSIC AS A PORTAL (Warm Overlay) -->
     <section class="py-32 bg-gradient-to-b from-alma-obsidian via-alma-rust/10 to-alma-obsidian relative overflow-hidden">
         <div class="separator-gradient"></div>
-        <div class="absolute inset-0 z-0 opacity-20">
-             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-alma-rust/30 rounded-full blur-[120px] animate-pulse-slow"></div>
+        <div class="absolute inset-0 z-0 opacity-30">
+             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-alma-rust/20 rounded-full blur-[120px] animate-pulse-slow"></div>
         </div>
 
         <div class="relative z-10 max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
             <!-- Player Visual -->
-            <div class="bg-[#140F0D] border border-white/5 p-8 aspect-square flex flex-col justify-center items-center text-center shadow-2xl relative group">
-                 <!-- Image de fond -->
-                 <img src="sound.jpg" class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-luminosity grayscale group-hover:opacity-40 transition-opacity" alt="Cover" onerror="this.src='https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=2600&auto=format&fit=crop'">
+            <div class="bg-[#181514] border border-white/5 p-8 aspect-square flex flex-col justify-center items-center text-center shadow-2xl relative group">
+                 <img src="sound.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity grayscale group-hover:opacity-50 transition-opacity" alt="Cover" onerror="this.src='https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=2600&auto=format&fit=crop'">
                  <div class="absolute inset-0 bg-gradient-to-t from-alma-obsidian/90 to-transparent"></div>
                  
                  <div class="relative z-10 w-full flex flex-col items-center">
@@ -331,8 +310,8 @@
 
             <!-- Text -->
             <div>
-                <h2 class="font-serif text-4xl text-alma-sand mb-8">Music is the guide.</h2>
-                <div class="space-y-6 text-alma-sand/80 font-light text-lg mb-12">
+                <h2 class="font-serif text-4xl text-alma-cream mb-8">Music is the guide.</h2>
+                <div class="space-y-6 text-alma-sand/90 font-light text-lg mb-12">
                     <p>Afro rhythms. Arabo-house.</p>
                     <p>Percussion. Deep bass.</p>
                 </div>
@@ -345,19 +324,19 @@
         </div>
     </section>
 
-    <!-- 6. WHO IT'S FOR (Split Layout - Warm Dark) -->
-    <section class="py-24 md:py-32 bg-alma-obsidian px-6 relative grain-overlay">
+    <!-- 6. WHO IT'S FOR (Lighter Background) -->
+    <section class="py-24 md:py-32 bg-[#12100E] px-6 relative grain-overlay">
         <div class="separator-gradient"></div>
         <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
             
-            <div class="relative aspect-[4/5] overflow-hidden rounded-sm order-last md:order-first shadow-2xl">
-                 <img src="profile.jpg" class="w-full h-full object-cover opacity-60 hover:opacity-80 transition-opacity duration-700" alt="Atmospheric Portrait" onerror="this.src='https://images.unsplash.com/photo-1535295972055-1c762f4483e5?q=80&w=1962&auto=format&fit=crop'">
-                 <div class="absolute inset-0 bg-gradient-to-t from-alma-obsidian via-transparent to-transparent"></div>
+            <div class="relative aspect-[4/5] overflow-hidden rounded-sm order-last md:order-first shadow-2xl border border-white/5">
+                 <img src="profile.jpg" class="w-full h-full object-cover opacity-70 hover:opacity-90 transition-opacity duration-700" alt="Atmospheric Portrait" onerror="this.src='https://images.unsplash.com/photo-1535295972055-1c762f4483e5?q=80&w=1962&auto=format&fit=crop'">
+                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100E] via-transparent to-transparent"></div>
             </div>
 
             <div>
                 <h2 class="font-serif text-3xl text-alma-cream mb-12">This is for you if:</h2>
-                <ul class="space-y-6 text-alma-sand/80 font-light text-lg">
+                <ul class="space-y-6 text-alma-sand/90 font-light text-lg">
                     <li class="flex items-center gap-4">
                         <span class="h-[1px] w-4 bg-alma-rust"></span> Your mind never stops
                     </li>
@@ -375,14 +354,14 @@
                     </li>
                 </ul>
                 <div class="mt-12 pt-8 border-t border-white/5">
-                    <p class="text-xs uppercase tracking-[0.2em] text-alma-sand/40">No dance level required. Just a body.</p>
+                    <p class="text-xs uppercase tracking-[0.2em] text-alma-sand/50">No dance level required. Just a body.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 7. PRACTICAL & PRICING -->
-    <section id="practical" class="pt-16 pb-32 bg-[#0C0807] px-6 border-t border-white/5">
+    <!-- 7. PRACTICAL & PRICING (Improved Visibility) -->
+    <section id="practical" class="pt-16 pb-32 bg-[#1C1917] px-6 border-t border-white/5">
         <div class="separator-gradient"></div>
         
         <div class="text-center mb-16">
@@ -392,10 +371,10 @@
 
         <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 items-stretch">
             
-            <!-- COLONNE 1 : DETAILS (CARD STYLE) -->
-            <div class="p-8 border border-white/5 bg-white/[0.02] hover:bg-white/[0.04] transition-colors duration-500 flex flex-col">
+            <!-- DETAILS -->
+            <div class="p-8 border border-white/10 bg-[#24201E] hover:bg-[#292524] transition-colors duration-500 flex flex-col shadow-xl">
                 <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-white/5 pb-4">Details</h3>
-                <div class="space-y-4 text-sm font-light text-alma-sand/60 font-mono">
+                <div class="space-y-4 text-sm font-light text-alma-sand/80 font-mono">
                     <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="clock" class="w-4 h-4 text-alma-rust"></i> Duration</span> <span class="text-white">60–75 min</span></div>
                     <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="moon" class="w-4 h-4 text-alma-rust"></i> Light</span> <span class="text-white">Low / Dark</span></div>
                     <div class="flex items-center justify-between"><span class="flex items-center gap-3"><i data-lucide="footprints" class="w-4 h-4 text-alma-rust"></i> Feet</span> <span class="text-white">Barefoot</span></div>
@@ -403,41 +382,40 @@
                 </div>
             </div>
 
-            <!-- COLONNE 2 : PRICING (CARD STYLE) -->
-            <div class="p-8 border border-white/5 bg-white/[0.02] hover:bg-white/[0.04] transition-colors duration-500 flex flex-col text-center relative group">
-                <!-- Petit highlight visuel pour le prix -->
-                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-alma-rust to-transparent opacity-50"></div>
+            <!-- PRICING (Highlighted) -->
+            <div class="p-8 border border-alma-rust/30 bg-alma-rust/10 hover:bg-alma-rust/15 transition-colors duration-500 flex flex-col text-center relative group shadow-xl">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-alma-rust to-transparent opacity-80"></div>
                 
-                <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-white/5 pb-4">Energy Exchange</h3>
+                <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-alma-rust/20 pb-4">Energy Exchange</h3>
                 
                 <div class="flex-grow flex flex-col justify-center">
                     <div class="flex items-baseline justify-center gap-2 mb-2">
-                        <span class="text-4xl font-serif text-alma-sand">20€</span>
-                        <span class="text-xs uppercase text-alma-sand/40">Drop In</span>
+                        <span class="text-5xl font-serif text-alma-cream">35€</span>
+                        <span class="text-xs uppercase text-alma-sand/60">Drop In</span>
                     </div>
-                    <p class="text-sm font-light text-alma-sand/60 mb-8">Drop in. No commitment.</p>
+                    <p class="text-sm font-light text-alma-sand/80 mb-8">Drop in. No commitment.</p>
                     
-                    <a href="https://almacircle.fillout.com/register" target="_blank" class="block w-full py-4 bg-alma-rust text-white text-center font-serif text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-alma-obsidian transition-colors shadow-lg">
+                    <a href="https://almacircle.fillout.com/register" target="_blank" class="block w-full py-4 bg-alma-rust text-white text-center font-serif text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-black transition-colors shadow-lg">
                         Book your session
                     </a>
-                    <p class="mt-4 text-[10px] text-alma-sand/30 uppercase tracking-widest text-center">Class packs available</p>
+                    <p class="mt-4 text-[10px] text-alma-sand/40 uppercase tracking-widest text-center">Class packs available</p>
                 </div>
             </div>
 
-            <!-- COLONNE 3 : LOCATION (CARD STYLE) -->
-            <div class="p-8 border border-white/5 bg-white/[0.02] hover:bg-white/[0.04] transition-colors duration-500 flex flex-col">
+            <!-- LOCATION -->
+            <div class="p-8 border border-white/10 bg-[#24201E] hover:bg-[#292524] transition-colors duration-500 flex flex-col shadow-xl">
                 <h3 class="font-serif text-lg text-alma-gold mb-6 border-b border-white/5 pb-4">Location</h3>
                 <div class="space-y-4">
                     <div class="h-40 w-full overflow-hidden rounded-sm border border-white/5 relative group">
-                        <img src="portugal.jpg" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700" alt="Lisbon" onerror="this.src='https://images.unsplash.com/photo-1559737594-b9574d5b1b93?q=80&w=2600&auto=format&fit=crop'">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex items-end p-4">
+                        <img src="portugal.jpg" class="w-full h-full object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-700" alt="Lisbon" onerror="this.src='https://images.unsplash.com/photo-1559737594-b9574d5b1b93?q=80&w=2600&auto=format&fit=crop'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917] to-transparent flex items-end p-4">
                             <p class="text-white font-serif text-sm">Lisbon</p>
                         </div>
                     </div>
                     <div class="flex items-start gap-3 mt-4">
                          <i data-lucide="map-pin" class="w-4 h-4 text-alma-rust mt-1 flex-shrink-0"></i>
-                         <p class="text-xs text-alma-sand/60 leading-relaxed font-light">
-                            Exact location shared after booking.<br>A space for mystery and safety.
+                         <p class="text-xs text-alma-sand/70 leading-relaxed font-light">
+                            Intimate studio space.<br>Details upon booking.
                          </p>
                     </div>
                 </div>
@@ -447,33 +425,33 @@
     </section>
 
     <!-- NEW SECTION: BENEFITS (The Shift) -->
-    <section class="pt-16 pb-24 bg-alma-obsidian border-t border-white/5">
+    <section class="pt-16 pb-24 bg-[#12100E] border-t border-white/5">
         <div class="separator-gradient"></div>
         <div class="max-w-5xl mx-auto px-6">
             <div class="grid md:grid-cols-2 gap-16 items-center">
                 <div>
                     <span class="text-alma-gold text-[10px] tracking-[0.3em] uppercase block mb-6">The Aftermath</span>
                     <h2 class="font-serif text-3xl md:text-4xl text-alma-cream mb-8">Not transformed.<br>Just more yourself.</h2>
-                    <p class="text-alma-sand/70 font-light leading-relaxed">
+                    <p class="text-alma-sand/80 font-light leading-relaxed">
                         We don't promise a new you. We promise a space to find the real you, buried under the noise.
                     </p>
                 </div>
-                <div class="grid grid-cols-2 gap-8">
-                    <div class="p-6 border border-white/5 bg-white/[0.02]">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-6 border border-white/10 bg-[#1C1917] hover:bg-[#24201E] transition-colors">
                         <h4 class="text-alma-cream font-serif text-lg mb-2">Calmer</h4>
-                        <p class="text-alma-sand/50 text-xs">Nervous system regulated.</p>
+                        <p class="text-alma-sand/60 text-xs">Nervous system regulated.</p>
                     </div>
-                    <div class="p-6 border border-white/5 bg-white/[0.02]">
+                    <div class="p-6 border border-white/10 bg-[#1C1917] hover:bg-[#24201E] transition-colors">
                         <h4 class="text-alma-cream font-serif text-lg mb-2">Lighter</h4>
-                        <p class="text-alma-sand/50 text-xs">Emotional weight released.</p>
+                        <p class="text-alma-sand/60 text-xs">Emotional weight released.</p>
                     </div>
-                    <div class="p-6 border border-white/5 bg-white/[0.02]">
+                    <div class="p-6 border border-white/10 bg-[#1C1917] hover:bg-[#24201E] transition-colors">
                         <h4 class="text-alma-cream font-serif text-lg mb-2">Grounded</h4>
-                        <p class="text-alma-sand/50 text-xs">Back in your body.</p>
+                        <p class="text-alma-sand/60 text-xs">Back in your body.</p>
                     </div>
-                    <div class="p-6 border border-white/5 bg-white/[0.02]">
+                    <div class="p-6 border border-white/10 bg-[#1C1917] hover:bg-[#24201E] transition-colors">
                         <h4 class="text-alma-cream font-serif text-lg mb-2">Connected</h4>
-                        <p class="text-alma-sand/50 text-xs">To yourself and others.</p>
+                        <p class="text-alma-sand/60 text-xs">To yourself and others.</p>
                     </div>
                 </div>
             </div>
@@ -481,7 +459,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="py-24 bg-[#0C0807] px-6">
+    <section class="py-24 bg-alma-obsidian px-6">
         <div class="separator-gradient"></div>
         <div class="max-w-2xl mx-auto space-y-4">
             <h2 class="font-serif text-3xl text-alma-cream text-center mb-16">Common Questions</h2>
@@ -490,36 +468,36 @@
                     Do I need to know how to dance?
                     <span class="text-alma-gold text-xl">+</span>
                 </summary>
-                <p class="mt-4 text-sm font-light text-alma-sand/60 pl-4">No. There are no steps to learn. Just follow your own rhythm.</p>
+                <p class="mt-4 text-sm font-light text-alma-sand/70 pl-4">No. There are no steps to learn. Just follow your own rhythm.</p>
             </details>
             <details class="group border-b border-white/10 pb-4">
                 <summary class="flex justify-between items-center font-serif text-alma-sand cursor-pointer hover:text-alma-gold transition-colors">
                     Is it spiritual?
                     <span class="text-alma-gold text-xl">+</span>
                 </summary>
-                <p class="mt-4 text-sm font-light text-alma-sand/60 pl-4">It’s embodied. No dogma, no rituals. Just you and the music.</p>
+                <p class="mt-4 text-sm font-light text-alma-sand/70 pl-4">It’s embodied. No dogma, no rituals. Just you and the music.</p>
             </details>
             <details class="group border-b border-white/10 pb-4">
                 <summary class="flex justify-between items-center font-serif text-alma-sand cursor-pointer hover:text-alma-gold transition-colors">
                     Can I come alone?
                     <span class="text-alma-gold text-xl">+</span>
                 </summary>
-                <p class="mt-4 text-sm font-light text-alma-sand/60 pl-4">Yes. The space is safe and welcoming for solo participants.</p>
+                <p class="mt-4 text-sm font-light text-alma-sand/70 pl-4">Yes. The space is safe and welcoming for solo participants.</p>
             </details>
              <details class="group border-b border-white/10 pb-4">
                 <summary class="flex justify-between items-center font-serif text-alma-sand cursor-pointer hover:text-alma-gold transition-colors">
                     What should I wear?
                     <span class="text-alma-gold text-xl">+</span>
                 </summary>
-                <p class="mt-4 text-sm font-light text-alma-sand/60 pl-4">Comfortable clothes you can move and sweat in. We usually dance barefoot or in socks.</p>
+                <p class="mt-4 text-sm font-light text-alma-sand/70 pl-4">Comfortable clothes you can move and sweat in. We usually dance barefoot or in socks.</p>
             </details>
         </div>
     </section>
 
     <!-- TESTIMONIALS -->
-    <section class="py-32 bg-alma-obsidian px-6 text-center">
+    <section class="py-32 bg-[#12100E] px-6 text-center">
         <div class="separator-gradient"></div>
-        <div class="max-w-3xl mx-auto space-y-12 opacity-80">
+        <div class="max-w-3xl mx-auto space-y-12 opacity-90">
             <p class="font-serif text-2xl md:text-3xl text-alma-cream italic">“I didn’t think. I moved.”</p>
             <p class="font-serif text-2xl md:text-3xl text-alma-rust italic">“I left lighter.”</p>
             <p class="font-serif text-2xl md:text-3xl text-alma-gold italic">“I felt my body again.”</p>
@@ -531,17 +509,17 @@
         <div class="max-w-md mx-auto px-6">
             <h2 class="font-serif text-xl text-alma-sand mb-8">Alma is a space to release,<br><span class="italic text-alma-gold">not to perform.</span></h2>
             
-            <!-- CTA FOOTER MODIFIÉ (Style HERO) -->
+            <!-- CTA FOOTER -->
             <div class="mb-12">
                  <a href="https://almacircle.fillout.com/register" target="_blank" class="inline-block px-12 py-4 bg-alma-rust text-white font-serif text-xs uppercase tracking-[0.25em] hover:bg-white hover:text-alma-obsidian transition-all duration-500 shadow-[0_0_40px_rgba(88,41,30,0.5)]">
-                    Join the release session
+                    Book your session
                 </a>
             </div>
 
             <div class="flex justify-center gap-8 text-[10px] uppercase tracking-widest mt-12">
                 <a href="#" class="hover:text-alma-gold">Instagram</a>
                 <span>© 2025 Alma</span>
-                <a href="#" class="hover:text-alma-gold">Contact</a>
+                <a href="mailto:hello@alma-experience.com" class="hover:text-alma-gold">Contact</a>
             </div>
         </div>
     </footer>
